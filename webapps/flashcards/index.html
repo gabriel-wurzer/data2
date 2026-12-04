@@ -158,7 +158,7 @@ function showCard() {
     <div class="bar"><span>${state.index + 1} / ${state.round.length}</span>
       <span class="progress"><i style="width:${done}%"></i></span>
       <span>${state.right} right</span></div>
-    <img class="picture" src="${card.image}" alt="" onerror="this.replaceWith(placeholder())">
+    ${card.image ? `<img class="picture" src="${card.image}" alt="" onerror="this.replaceWith(placeholder())">` : ""}
     <div class="question">${card.question}</div>
     <div class="hint">Tap every answer you think is right, then check.</div>
     <div id="answers"></div>

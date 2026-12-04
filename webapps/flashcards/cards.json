@@ -187,6 +187,124 @@
         1
       ],
       "explanation": "Residual = table value (later: measured value) minus prediction. Positive: the line was too low."
+    },
+    {
+      "id": "language-model",
+      "session": 5,
+      "image": "images/llm.png",
+      "question": "What does a language model do?",
+      "answers": [
+        "It guesses the next piece of text from the text so far",
+        "It repeats that guess, piece by piece, until the text is done",
+        "It looks the answer up in a database of facts",
+        "It understands the question and then writes the true answer"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Our street-name model guessed the next letter; ChatGPT guesses the next word piece. Same job, again and again."
+    },
+    {
+      "id": "token",
+      "session": 5,
+      "image": "images/token.png",
+      "question": "What is a token?",
+      "answers": [
+        "A piece of text the model works with",
+        "In our model a single letter; in ChatGPT often a word fragment",
+        "Always one whole word",
+        "A password the model needs to start"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "\"gumpendorfer straße\" was 19 tokens for our model: letters, the space and ß."
+    },
+    {
+      "id": "vocabulary",
+      "session": 5,
+      "image": "images/vocabulary.png",
+      "question": "What is a model's vocabulary?",
+      "answers": [
+        "All the tokens it knows",
+        "For our street names: 54 signs, plus the begin and end marks",
+        "All the words of a dictionary, with their meanings",
+        "The texts it was trained on"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Real models know tens of thousands of word pieces; ours knew 54 signs and two marks."
+    },
+    {
+      "id": "probability",
+      "session": 5,
+      "question": "After \"g\", our model gave \"a\" a probability of 0.59. What does that mean?",
+      "answers": [
+        "In about 59 of 100 cases, \"a\" came next after \"g\"",
+        "When drawing, \"a\" gets 59 of every 100 lottery tickets",
+        "\"a\" will come next 59 times in a row",
+        "The model is 59 % sure that the name is real"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "A probability is a share between 0 and 1. Our model got it by counting: 4177 of 7028 pairs after \"g\" were \"ga\"."
+    },
+    {
+      "id": "context",
+      "session": 5,
+      "image": "images/context-window.png",
+      "question": "What is the context of a language model?",
+      "answers": [
+        "The text so far that it looks at to guess the next piece",
+        "With three letters of context, our names looked much more real",
+        "The topic the user has in mind",
+        "The list of all names it was trained on"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "One letter back gave letter salad; three letters back gave names like \"antgasse\". Real models look back thousands of pieces."
+    },
+    {
+      "id": "temperature",
+      "session": 5,
+      "image": "images/temperature.png",
+      "question": "What does turning the temperature up do?",
+      "answers": [
+        "Rare tokens get a real chance, the output gets more varied",
+        "More surprises, and more risk of nonsense",
+        "The model gets more accurate",
+        "The model thinks longer"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "At temperature 2 the probability of \"a\" after \"g\" fell from 0.59 to 0.25; at 0.5 it rose to 0.91. Neither is more true."
+    },
+    {
+      "id": "hallucination",
+      "session": 5,
+      "image": "images/hallucination.png",
+      "question": "Why does a language model hallucinate?",
+      "answers": [
+        "It aims at plausible text; being true is not built in",
+        "It writes what is likely, and a likely-sounding name need not exist",
+        "It is a rare bug that the next update will remove",
+        "It only happens when the temperature is too high"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "192 of our 200 invented names were not in the list, and some sounded convincingly Viennese. Check what matters."
     }
   ]
 }
